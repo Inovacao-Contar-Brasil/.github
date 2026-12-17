@@ -1,4 +1,4 @@
-<img src="./assets/capa.svg" width="100%" alt="Contar Brasil • Inovação e Tecnologia | Software, dados e automação">
+<img src="./assets/inovacao.svg" width="100%" alt="Contar Brasil • Inovação e Tecnologia | Software, dados e automação">
 
 <p align="center"><a href="https://www.contarbrasil.com.br/"><strong>Conheça a Contar Brasil</strong></a>　 ·　 <a href="https://www.contarbrasil.com.br/contato/"><strong>Fale com a equipe ↗</strong></a></p>
 
